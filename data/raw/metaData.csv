@@ -1,0 +1,10 @@
+field,type,description,example
+chunk_id,string,Unique identifier of a document chunk used as retrieval evidence,doc_0001_chunk_1
+doc_id,string,Unique identifier of the original document,doc_0001
+title,string,Title describing the document topic or report,APAC CDN Outage Report
+chunk_text,string,Text content of a corpus chunk (300–400 words),The March outage occurred due to...
+question_id,string,Unique identifier for a question,q_0001
+question,string,Natural language question requiring retrieval grounded answer,What caused the APAC outage in March?
+answer,string,Ground truth answer used for evaluation in training set,A misconfigured CDN cache invalidation rule
+gold_chunk_ids,list[chunk_id],List of chunk IDs containing evidence supporting the answer,[doc_0001_chunk_2]
+cited_chunk_ids,list[chunk_id],Chunk IDs cited by a model in its answer,[doc_0001_chunk_2]

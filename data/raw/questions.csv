@@ -1,0 +1,501 @@
+question_id,question
+q_0001,What was the root cause of the API gateway failure?
+q_0002,What was the root cause of the billing system outage?
+q_0003,What was the root cause of the database replication lag?
+q_0004,What was the root cause of the billing system outage?
+q_0005,What was the root cause of the API gateway failure?
+q_0006,What was the root cause of the billing system outage?
+q_0007,What was the root cause of the recommendation engine error?
+q_0008,What was the root cause of the API gateway failure?
+q_0009,What was the root cause of the database replication lag?
+q_0010,What was the root cause of the recommendation engine error?
+q_0011,What was the root cause of the billing system outage?
+q_0012,What was the root cause of the cache invalidation error?
+q_0013,What was the root cause of the security breach investigation?
+q_0014,What was the root cause of the recommendation engine error?
+q_0015,What was the root cause of the authentication failure?
+q_0016,What was the root cause of the CDN outage?
+q_0017,What was the root cause of the billing system outage?
+q_0018,What was the root cause of the API gateway failure?
+q_0019,What was the root cause of the API gateway failure?
+q_0020,What was the root cause of the streaming latency issue?
+q_0021,What was the root cause of the login outage?
+q_0022,What was the root cause of the recommendation engine error?
+q_0023,What was the root cause of the CDN outage?
+q_0024,What was the root cause of the recommendation engine error?
+q_0025,What was the root cause of the billing system outage?
+q_0026,What was the root cause of the streaming latency issue?
+q_0027,What was the root cause of the cache invalidation error?
+q_0028,What was the root cause of the CDN outage?
+q_0029,What was the root cause of the streaming latency issue?
+q_0030,What was the root cause of the security breach investigation?
+q_0031,What was the root cause of the streaming latency issue?
+q_0032,What was the root cause of the streaming latency issue?
+q_0033,What was the root cause of the billing system outage?
+q_0034,What was the root cause of the CDN outage?
+q_0035,What was the root cause of the streaming latency issue?
+q_0036,What was the root cause of the database replication lag?
+q_0037,What was the root cause of the CDN outage?
+q_0038,What was the root cause of the billing system outage?
+q_0039,What was the root cause of the billing system outage?
+q_0040,What was the root cause of the database replication lag?
+q_0041,What was the root cause of the database replication lag?
+q_0042,What was the root cause of the security breach investigation?
+q_0043,What was the root cause of the authentication failure?
+q_0044,What was the root cause of the security breach investigation?
+q_0045,What was the root cause of the streaming latency issue?
+q_0046,What was the root cause of the recommendation engine error?
+q_0047,What was the root cause of the recommendation engine error?
+q_0048,What was the root cause of the recommendation engine error?
+q_0049,What was the root cause of the login outage?
+q_0050,What was the root cause of the billing system outage?
+q_0051,What was the root cause of the API gateway failure?
+q_0052,What was the root cause of the streaming latency issue?
+q_0053,What was the root cause of the security breach investigation?
+q_0054,What was the root cause of the streaming latency issue?
+q_0055,What was the root cause of the authentication failure?
+q_0056,What was the root cause of the database replication lag?
+q_0057,What was the root cause of the API gateway failure?
+q_0058,What was the root cause of the authentication failure?
+q_0059,What was the root cause of the database replication lag?
+q_0060,What was the root cause of the authentication failure?
+q_0061,What was the root cause of the streaming latency issue?
+q_0062,What was the root cause of the login outage?
+q_0063,What was the root cause of the recommendation engine error?
+q_0064,What was the root cause of the API gateway failure?
+q_0065,What was the root cause of the cache invalidation error?
+q_0066,What was the root cause of the streaming latency issue?
+q_0067,What was the root cause of the database replication lag?
+q_0068,What was the root cause of the database replication lag?
+q_0069,What was the root cause of the login outage?
+q_0070,What was the root cause of the CDN outage?
+q_0071,What was the root cause of the security breach investigation?
+q_0072,What was the root cause of the recommendation engine error?
+q_0073,What was the root cause of the API gateway failure?
+q_0074,What was the root cause of the security breach investigation?
+q_0075,What was the root cause of the streaming latency issue?
+q_0076,What was the root cause of the cache invalidation error?
+q_0077,What was the root cause of the billing system outage?
+q_0078,What was the root cause of the authentication failure?
+q_0079,What was the root cause of the streaming latency issue?
+q_0080,What was the root cause of the authentication failure?
+q_0081,What was the root cause of the streaming latency issue?
+q_0082,What was the root cause of the cache invalidation error?
+q_0083,What was the root cause of the recommendation engine error?
+q_0084,What was the root cause of the streaming latency issue?
+q_0085,What was the root cause of the database replication lag?
+q_0086,What was the root cause of the streaming latency issue?
+q_0087,What was the root cause of the security breach investigation?
+q_0088,What was the root cause of the streaming latency issue?
+q_0089,What was the root cause of the authentication failure?
+q_0090,What was the root cause of the CDN outage?
+q_0091,What was the root cause of the database replication lag?
+q_0092,What was the root cause of the login outage?
+q_0093,What was the root cause of the streaming latency issue?
+q_0094,What was the root cause of the API gateway failure?
+q_0095,What was the root cause of the API gateway failure?
+q_0096,What was the root cause of the security breach investigation?
+q_0097,What was the root cause of the API gateway failure?
+q_0098,What was the root cause of the streaming latency issue?
+q_0099,What was the root cause of the CDN outage?
+q_0100,What was the root cause of the recommendation engine error?
+q_0101,What was the root cause of the streaming latency issue?
+q_0102,What was the root cause of the login outage?
+q_0103,What was the root cause of the API gateway failure?
+q_0104,What was the root cause of the login outage?
+q_0105,What was the root cause of the cache invalidation error?
+q_0106,What was the root cause of the security breach investigation?
+q_0107,What was the root cause of the CDN outage?
+q_0108,What was the root cause of the CDN outage?
+q_0109,What was the root cause of the authentication failure?
+q_0110,What was the root cause of the security breach investigation?
+q_0111,What was the root cause of the billing system outage?
+q_0112,What was the root cause of the streaming latency issue?
+q_0113,What was the root cause of the security breach investigation?
+q_0114,What was the root cause of the security breach investigation?
+q_0115,What was the root cause of the cache invalidation error?
+q_0116,What was the root cause of the API gateway failure?
+q_0117,What was the root cause of the API gateway failure?
+q_0118,What was the root cause of the security breach investigation?
+q_0119,What was the root cause of the login outage?
+q_0120,What was the root cause of the API gateway failure?
+q_0121,What was the root cause of the streaming latency issue?
+q_0122,What was the root cause of the security breach investigation?
+q_0123,What was the root cause of the authentication failure?
+q_0124,What was the root cause of the CDN outage?
+q_0125,What was the root cause of the security breach investigation?
+q_0126,What was the root cause of the database replication lag?
+q_0127,What was the root cause of the cache invalidation error?
+q_0128,What was the root cause of the cache invalidation error?
+q_0129,What was the root cause of the database replication lag?
+q_0130,What was the root cause of the CDN outage?
+q_0131,What was the root cause of the billing system outage?
+q_0132,What was the root cause of the recommendation engine error?
+q_0133,What was the root cause of the authentication failure?
+q_0134,What was the root cause of the database replication lag?
+q_0135,What was the root cause of the authentication failure?
+q_0136,What was the root cause of the authentication failure?
+q_0137,What was the root cause of the API gateway failure?
+q_0138,What was the root cause of the database replication lag?
+q_0139,What was the root cause of the database replication lag?
+q_0140,What was the root cause of the CDN outage?
+q_0141,What was the root cause of the login outage?
+q_0142,What was the root cause of the API gateway failure?
+q_0143,What was the root cause of the login outage?
+q_0144,What was the root cause of the billing system outage?
+q_0145,What was the root cause of the login outage?
+q_0146,What was the root cause of the login outage?
+q_0147,What was the root cause of the streaming latency issue?
+q_0148,What was the root cause of the login outage?
+q_0149,What was the root cause of the cache invalidation error?
+q_0150,What was the root cause of the cache invalidation error?
+q_0151,What was the root cause of the billing system outage?
+q_0152,What was the root cause of the database replication lag?
+q_0153,What was the root cause of the streaming latency issue?
+q_0154,What was the root cause of the API gateway failure?
+q_0155,What was the root cause of the database replication lag?
+q_0156,What was the root cause of the streaming latency issue?
+q_0157,What was the root cause of the recommendation engine error?
+q_0158,What was the root cause of the database replication lag?
+q_0159,What was the root cause of the authentication failure?
+q_0160,What was the root cause of the database replication lag?
+q_0161,What was the root cause of the security breach investigation?
+q_0162,What was the root cause of the database replication lag?
+q_0163,What was the root cause of the authentication failure?
+q_0164,What was the root cause of the database replication lag?
+q_0165,What was the root cause of the API gateway failure?
+q_0166,What was the root cause of the billing system outage?
+q_0167,What was the root cause of the CDN outage?
+q_0168,What was the root cause of the API gateway failure?
+q_0169,What was the root cause of the login outage?
+q_0170,What was the root cause of the database replication lag?
+q_0171,What was the root cause of the cache invalidation error?
+q_0172,What was the root cause of the recommendation engine error?
+q_0173,What was the root cause of the CDN outage?
+q_0174,What was the root cause of the billing system outage?
+q_0175,What was the root cause of the login outage?
+q_0176,What was the root cause of the cache invalidation error?
+q_0177,What was the root cause of the database replication lag?
+q_0178,What was the root cause of the billing system outage?
+q_0179,What was the root cause of the streaming latency issue?
+q_0180,What was the root cause of the security breach investigation?
+q_0181,What was the root cause of the login outage?
+q_0182,What was the root cause of the recommendation engine error?
+q_0183,What was the root cause of the login outage?
+q_0184,What was the root cause of the billing system outage?
+q_0185,What was the root cause of the CDN outage?
+q_0186,What was the root cause of the database replication lag?
+q_0187,What was the root cause of the recommendation engine error?
+q_0188,What was the root cause of the recommendation engine error?
+q_0189,What was the root cause of the billing system outage?
+q_0190,What was the root cause of the recommendation engine error?
+q_0191,What was the root cause of the login outage?
+q_0192,What was the root cause of the recommendation engine error?
+q_0193,What was the root cause of the recommendation engine error?
+q_0194,What was the root cause of the security breach investigation?
+q_0195,What was the root cause of the cache invalidation error?
+q_0196,What was the root cause of the recommendation engine error?
+q_0197,What was the root cause of the billing system outage?
+q_0198,What was the root cause of the cache invalidation error?
+q_0199,What was the root cause of the login outage?
+q_0200,What was the root cause of the login outage?
+q_0201,What was the root cause of the database replication lag?
+q_0202,What was the root cause of the login outage?
+q_0203,What was the root cause of the security breach investigation?
+q_0204,What was the root cause of the API gateway failure?
+q_0205,What was the root cause of the billing system outage?
+q_0206,What was the root cause of the database replication lag?
+q_0207,What was the root cause of the login outage?
+q_0208,What was the root cause of the streaming latency issue?
+q_0209,What was the root cause of the login outage?
+q_0210,What was the root cause of the cache invalidation error?
+q_0211,What was the root cause of the login outage?
+q_0212,What was the root cause of the authentication failure?
+q_0213,What was the root cause of the database replication lag?
+q_0214,What was the root cause of the database replication lag?
+q_0215,What was the root cause of the billing system outage?
+q_0216,What was the root cause of the API gateway failure?
+q_0217,What was the root cause of the cache invalidation error?
+q_0218,What was the root cause of the cache invalidation error?
+q_0219,What was the root cause of the CDN outage?
+q_0220,What was the root cause of the database replication lag?
+q_0221,What was the root cause of the database replication lag?
+q_0222,What was the root cause of the database replication lag?
+q_0223,What was the root cause of the CDN outage?
+q_0224,What was the root cause of the CDN outage?
+q_0225,What was the root cause of the security breach investigation?
+q_0226,What was the root cause of the CDN outage?
+q_0227,What was the root cause of the database replication lag?
+q_0228,What was the root cause of the billing system outage?
+q_0229,What was the root cause of the API gateway failure?
+q_0230,What was the root cause of the authentication failure?
+q_0231,What was the root cause of the database replication lag?
+q_0232,What was the root cause of the streaming latency issue?
+q_0233,What was the root cause of the recommendation engine error?
+q_0234,What was the root cause of the billing system outage?
+q_0235,What was the root cause of the cache invalidation error?
+q_0236,What was the root cause of the security breach investigation?
+q_0237,What was the root cause of the streaming latency issue?
+q_0238,What was the root cause of the API gateway failure?
+q_0239,What was the root cause of the login outage?
+q_0240,What was the root cause of the API gateway failure?
+q_0241,What was the root cause of the API gateway failure?
+q_0242,What was the root cause of the cache invalidation error?
+q_0243,What was the root cause of the cache invalidation error?
+q_0244,What was the root cause of the CDN outage?
+q_0245,What was the root cause of the CDN outage?
+q_0246,What was the root cause of the login outage?
+q_0247,What was the root cause of the streaming latency issue?
+q_0248,What was the root cause of the streaming latency issue?
+q_0249,What was the root cause of the authentication failure?
+q_0250,What was the root cause of the cache invalidation error?
+q_0251,What was the root cause of the login outage?
+q_0252,What was the root cause of the security breach investigation?
+q_0253,What was the root cause of the API gateway failure?
+q_0254,What was the root cause of the recommendation engine error?
+q_0255,What was the root cause of the CDN outage?
+q_0256,What was the root cause of the streaming latency issue?
+q_0257,What was the root cause of the login outage?
+q_0258,What was the root cause of the authentication failure?
+q_0259,What was the root cause of the cache invalidation error?
+q_0260,What was the root cause of the authentication failure?
+q_0261,What was the root cause of the API gateway failure?
+q_0262,What was the root cause of the database replication lag?
+q_0263,What was the root cause of the API gateway failure?
+q_0264,What was the root cause of the CDN outage?
+q_0265,What was the root cause of the streaming latency issue?
+q_0266,What was the root cause of the CDN outage?
+q_0267,What was the root cause of the billing system outage?
+q_0268,What was the root cause of the cache invalidation error?
+q_0269,What was the root cause of the streaming latency issue?
+q_0270,What was the root cause of the security breach investigation?
+q_0271,What was the root cause of the cache invalidation error?
+q_0272,What was the root cause of the security breach investigation?
+q_0273,What was the root cause of the API gateway failure?
+q_0274,What was the root cause of the API gateway failure?
+q_0275,What was the root cause of the login outage?
+q_0276,What was the root cause of the billing system outage?
+q_0277,What was the root cause of the streaming latency issue?
+q_0278,What was the root cause of the authentication failure?
+q_0279,What was the root cause of the database replication lag?
+q_0280,What was the root cause of the login outage?
+q_0281,What was the root cause of the database replication lag?
+q_0282,What was the root cause of the billing system outage?
+q_0283,What was the root cause of the streaming latency issue?
+q_0284,What was the root cause of the security breach investigation?
+q_0285,What was the root cause of the cache invalidation error?
+q_0286,What was the root cause of the login outage?
+q_0287,What was the root cause of the recommendation engine error?
+q_0288,What was the root cause of the streaming latency issue?
+q_0289,What was the root cause of the API gateway failure?
+q_0290,What was the root cause of the database replication lag?
+q_0291,What was the root cause of the login outage?
+q_0292,What was the root cause of the streaming latency issue?
+q_0293,What was the root cause of the CDN outage?
+q_0294,What was the root cause of the CDN outage?
+q_0295,What was the root cause of the recommendation engine error?
+q_0296,What was the root cause of the login outage?
+q_0297,What was the root cause of the CDN outage?
+q_0298,What was the root cause of the cache invalidation error?
+q_0299,What was the root cause of the streaming latency issue?
+q_0300,What was the root cause of the streaming latency issue?
+q_0301,What was the root cause of the CDN outage?
+q_0302,What was the root cause of the recommendation engine error?
+q_0303,What was the root cause of the login outage?
+q_0304,What was the root cause of the CDN outage?
+q_0305,What was the root cause of the CDN outage?
+q_0306,What was the root cause of the security breach investigation?
+q_0307,What was the root cause of the login outage?
+q_0308,What was the root cause of the cache invalidation error?
+q_0309,What was the root cause of the API gateway failure?
+q_0310,What was the root cause of the recommendation engine error?
+q_0311,What was the root cause of the billing system outage?
+q_0312,What was the root cause of the billing system outage?
+q_0313,What was the root cause of the streaming latency issue?
+q_0314,What was the root cause of the CDN outage?
+q_0315,What was the root cause of the database replication lag?
+q_0316,What was the root cause of the CDN outage?
+q_0317,What was the root cause of the streaming latency issue?
+q_0318,What was the root cause of the CDN outage?
+q_0319,What was the root cause of the authentication failure?
+q_0320,What was the root cause of the database replication lag?
+q_0321,What was the root cause of the billing system outage?
+q_0322,What was the root cause of the cache invalidation error?
+q_0323,What was the root cause of the recommendation engine error?
+q_0324,What was the root cause of the CDN outage?
+q_0325,What was the root cause of the security breach investigation?
+q_0326,What was the root cause of the login outage?
+q_0327,What was the root cause of the API gateway failure?
+q_0328,What was the root cause of the login outage?
+q_0329,What was the root cause of the API gateway failure?
+q_0330,What was the root cause of the authentication failure?
+q_0331,What was the root cause of the API gateway failure?
+q_0332,What was the root cause of the security breach investigation?
+q_0333,What was the root cause of the API gateway failure?
+q_0334,What was the root cause of the authentication failure?
+q_0335,What was the root cause of the CDN outage?
+q_0336,What was the root cause of the authentication failure?
+q_0337,What was the root cause of the recommendation engine error?
+q_0338,What was the root cause of the billing system outage?
+q_0339,What was the root cause of the authentication failure?
+q_0340,What was the root cause of the database replication lag?
+q_0341,What was the root cause of the recommendation engine error?
+q_0342,What was the root cause of the streaming latency issue?
+q_0343,What was the root cause of the billing system outage?
+q_0344,What was the root cause of the CDN outage?
+q_0345,What was the root cause of the cache invalidation error?
+q_0346,What was the root cause of the cache invalidation error?
+q_0347,What was the root cause of the API gateway failure?
+q_0348,What was the root cause of the cache invalidation error?
+q_0349,What was the root cause of the streaming latency issue?
+q_0350,What was the root cause of the recommendation engine error?
+q_0351,What was the root cause of the authentication failure?
+q_0352,What was the root cause of the cache invalidation error?
+q_0353,What was the root cause of the authentication failure?
+q_0354,What was the root cause of the recommendation engine error?
+q_0355,What was the root cause of the streaming latency issue?
+q_0356,What was the root cause of the login outage?
+q_0357,What was the root cause of the security breach investigation?
+q_0358,What was the root cause of the streaming latency issue?
+q_0359,What was the root cause of the login outage?
+q_0360,What was the root cause of the cache invalidation error?
+q_0361,What was the root cause of the authentication failure?
+q_0362,What was the root cause of the billing system outage?
+q_0363,What was the root cause of the CDN outage?
+q_0364,What was the root cause of the billing system outage?
+q_0365,What was the root cause of the security breach investigation?
+q_0366,What was the root cause of the security breach investigation?
+q_0367,What was the root cause of the security breach investigation?
+q_0368,What was the root cause of the cache invalidation error?
+q_0369,What was the root cause of the recommendation engine error?
+q_0370,What was the root cause of the API gateway failure?
+q_0371,What was the root cause of the login outage?
+q_0372,What was the root cause of the streaming latency issue?
+q_0373,What was the root cause of the security breach investigation?
+q_0374,What was the root cause of the authentication failure?
+q_0375,What was the root cause of the streaming latency issue?
+q_0376,What was the root cause of the security breach investigation?
+q_0377,What was the root cause of the login outage?
+q_0378,What was the root cause of the database replication lag?
+q_0379,What was the root cause of the CDN outage?
+q_0380,What was the root cause of the security breach investigation?
+q_0381,What was the root cause of the login outage?
+q_0382,What was the root cause of the streaming latency issue?
+q_0383,What was the root cause of the billing system outage?
+q_0384,What was the root cause of the API gateway failure?
+q_0385,What was the root cause of the billing system outage?
+q_0386,What was the root cause of the billing system outage?
+q_0387,What was the root cause of the recommendation engine error?
+q_0388,What was the root cause of the CDN outage?
+q_0389,What was the root cause of the security breach investigation?
+q_0390,What was the root cause of the CDN outage?
+q_0391,What was the root cause of the streaming latency issue?
+q_0392,What was the root cause of the database replication lag?
+q_0393,What was the root cause of the login outage?
+q_0394,What was the root cause of the authentication failure?
+q_0395,What was the root cause of the cache invalidation error?
+q_0396,What was the root cause of the authentication failure?
+q_0397,What was the root cause of the authentication failure?
+q_0398,What was the root cause of the login outage?
+q_0399,What was the root cause of the login outage?
+q_0400,What was the root cause of the authentication failure?
+q_0401,What was the root cause of the streaming latency issue?
+q_0402,What was the root cause of the login outage?
+q_0403,What was the root cause of the security breach investigation?
+q_0404,What was the root cause of the CDN outage?
+q_0405,What was the root cause of the recommendation engine error?
+q_0406,What was the root cause of the authentication failure?
+q_0407,What was the root cause of the login outage?
+q_0408,What was the root cause of the cache invalidation error?
+q_0409,What was the root cause of the database replication lag?
+q_0410,What was the root cause of the streaming latency issue?
+q_0411,What was the root cause of the login outage?
+q_0412,What was the root cause of the database replication lag?
+q_0413,What was the root cause of the security breach investigation?
+q_0414,What was the root cause of the streaming latency issue?
+q_0415,What was the root cause of the API gateway failure?
+q_0416,What was the root cause of the database replication lag?
+q_0417,What was the root cause of the authentication failure?
+q_0418,What was the root cause of the API gateway failure?
+q_0419,What was the root cause of the cache invalidation error?
+q_0420,What was the root cause of the API gateway failure?
+q_0421,What was the root cause of the database replication lag?
+q_0422,What was the root cause of the CDN outage?
+q_0423,What was the root cause of the billing system outage?
+q_0424,What was the root cause of the CDN outage?
+q_0425,What was the root cause of the streaming latency issue?
+q_0426,What was the root cause of the billing system outage?
+q_0427,What was the root cause of the billing system outage?
+q_0428,What was the root cause of the login outage?
+q_0429,What was the root cause of the security breach investigation?
+q_0430,What was the root cause of the database replication lag?
+q_0431,What was the root cause of the recommendation engine error?
+q_0432,What was the root cause of the streaming latency issue?
+q_0433,What was the root cause of the billing system outage?
+q_0434,What was the root cause of the API gateway failure?
+q_0435,What was the root cause of the streaming latency issue?
+q_0436,What was the root cause of the recommendation engine error?
+q_0437,What was the root cause of the authentication failure?
+q_0438,What was the root cause of the cache invalidation error?
+q_0439,What was the root cause of the database replication lag?
+q_0440,What was the root cause of the recommendation engine error?
+q_0441,What was the root cause of the authentication failure?
+q_0442,What was the root cause of the security breach investigation?
+q_0443,What was the root cause of the authentication failure?
+q_0444,What was the root cause of the database replication lag?
+q_0445,What was the root cause of the streaming latency issue?
+q_0446,What was the root cause of the login outage?
+q_0447,What was the root cause of the database replication lag?
+q_0448,What was the root cause of the recommendation engine error?
+q_0449,What was the root cause of the cache invalidation error?
+q_0450,What was the root cause of the cache invalidation error?
+q_0451,What was the root cause of the recommendation engine error?
+q_0452,What was the root cause of the security breach investigation?
+q_0453,What was the root cause of the security breach investigation?
+q_0454,What was the root cause of the cache invalidation error?
+q_0455,What was the root cause of the database replication lag?
+q_0456,What was the root cause of the streaming latency issue?
+q_0457,What was the root cause of the authentication failure?
+q_0458,What was the root cause of the CDN outage?
+q_0459,What was the root cause of the streaming latency issue?
+q_0460,What was the root cause of the authentication failure?
+q_0461,What was the root cause of the recommendation engine error?
+q_0462,What was the root cause of the database replication lag?
+q_0463,What was the root cause of the authentication failure?
+q_0464,What was the root cause of the security breach investigation?
+q_0465,What was the root cause of the security breach investigation?
+q_0466,What was the root cause of the cache invalidation error?
+q_0467,What was the root cause of the recommendation engine error?
+q_0468,What was the root cause of the CDN outage?
+q_0469,What was the root cause of the database replication lag?
+q_0470,What was the root cause of the authentication failure?
+q_0471,What was the root cause of the recommendation engine error?
+q_0472,What was the root cause of the billing system outage?
+q_0473,What was the root cause of the database replication lag?
+q_0474,What was the root cause of the cache invalidation error?
+q_0475,What was the root cause of the API gateway failure?
+q_0476,What was the root cause of the authentication failure?
+q_0477,What was the root cause of the streaming latency issue?
+q_0478,What was the root cause of the security breach investigation?
+q_0479,What was the root cause of the API gateway failure?
+q_0480,What was the root cause of the cache invalidation error?
+q_0481,What was the root cause of the API gateway failure?
+q_0482,What was the root cause of the billing system outage?
+q_0483,What was the root cause of the database replication lag?
+q_0484,What was the root cause of the streaming latency issue?
+q_0485,What was the root cause of the security breach investigation?
+q_0486,What was the root cause of the database replication lag?
+q_0487,What was the root cause of the billing system outage?
+q_0488,What was the root cause of the recommendation engine error?
+q_0489,What was the root cause of the cache invalidation error?
+q_0490,What was the root cause of the recommendation engine error?
+q_0491,What was the root cause of the recommendation engine error?
+q_0492,What was the root cause of the login outage?
+q_0493,What was the root cause of the security breach investigation?
+q_0494,What was the root cause of the security breach investigation?
+q_0495,What was the root cause of the streaming latency issue?
+q_0496,What was the root cause of the API gateway failure?
+q_0497,What was the root cause of the recommendation engine error?
+q_0498,What was the root cause of the API gateway failure?
+q_0499,What was the root cause of the API gateway failure?
+q_0500,What was the root cause of the streaming latency issue?

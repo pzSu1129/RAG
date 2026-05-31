@@ -8,19 +8,28 @@
 ### 1.2 软件环境配置
 本项目使用 Python 3.10。请在项目根目录下，使用以下命令一键安装所有所需依赖包：
 
-```bash
-# 建议在 Anaconda 虚拟环境中运行
 pip install -r requirements.txt
+
+
 
 ## 2. 测试输入样例说明
 
 ### 2.1 数据的获取渠道
 
-由于完整的 AgentEval 数据集和模型权重文件较大，项目使用本地挂载的数据集进行测试。在运行程序前，请确保 `data/` 目录下包含以下输入文件（已在提交的压缩包中内置）：
+由于完整的 AgentEval 数据集和模型权重文件较大，项目使用本地挂载的数据集进行测试。在运行程序前，请确保 `data/` 目录下包含以下输入文件以及模型权重：
 
 - **测试问答集:** `data/raw/train.csv`
+
 - **外部知识库:** `data/raw/corpus.csv`
+
 - **预先计算的向量索引:** `data/embeddings/corpus_embeddings.npy`
+
+- **Qwen1.5-1.8B-Chat**：项目根目录下
+
+- **bge-reranker-base**：项目根目录下
+
+  注：模型权重已打包在百度网盘链接下：
+  https://pan.baidu.com/s/1lRiTWUty28NRLnm2DOVNJw?pwd=uuhp 提取码: uuhp
 
 ### 2.2 测试输入样例展示
 
@@ -34,18 +43,14 @@ pip install -r requirements.txt
 
 
 如果您只想测试单次 RAG 管线的运行状态，请在终端执行基础评估脚本：
-Bash
-```
-python src/evaluate.py
-```
+Bash python src/evaluate.py
 
 - **预期输出:** 终端将打印每条测试问题的处理进度、Token 消耗量，以及最终的格式遵循准确率和平均推理延迟。
+
+  
 
 ### 执行核心消融实验
 
 要完整复现实验报告中关于“阈值敏感性”**与**“Top-K召回影响”的真实数据与图表，请运行此核心脚本：
 
-Bash
-```
-python src/ablations.py
-```
+Bash python src/ablations.py
